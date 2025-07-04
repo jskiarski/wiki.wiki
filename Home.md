@@ -1,3 +1,3 @@
 Welcome to the wiki wiki!
 
-Setup steps
+[Setup Env](https://github.com/jskiarski/wiki/wiki/Setup-environment)
